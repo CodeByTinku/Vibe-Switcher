@@ -25,6 +25,11 @@
 *   **Context API**: For global state management of the application theme.
 *   **LocalStorage**: For persisting user preferences.
 
+---
+## 
+🚀 Demo You can try **Vibe Switcher** live here: [![Deploy with Vercel](https://vercel.com/button)](https://vibe-switcher.vercel.app/)
+
+
 ## 📦 Getting Started
 
 1.  **Clone the repository**
