@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Default variables - will be overridden by JS */
+  --color-bg: #ffffff;
+  --color-text: #0f172a;
+  --color-primary: #3b82f6;
+  --color-secondary: #64748b;
+  --color-accent: #f59e0b;
+  --font-primary: 'Inter', sans-serif;
+  --radius-primary: 0.5rem;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-primary);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+@layer utilities {
+  .smooth-transition {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, transform, box-shadow;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+  }
+}
